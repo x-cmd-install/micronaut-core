@@ -14,24 +14,24 @@ x install micronaut-core
 
 ## Code insight
 
-Total: **1,052,940** lines of code across **13332** files in the top 5 languages.
+Total: **1,057,653** lines of code across **13344** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 595,585 | 266,292 | 93,083 | 7859 |
-| Groovy | 373,563 | 33,302 | 82,246 | 3415 |
+| Java | 599,533 | 267,040 | 93,504 | 7871 |
+| Groovy | 374,144 | 33,312 | 82,348 | 3415 |
 | Python | 34,197 | 2,628 | 6,353 | 617 |
 | Kotlin | 31,470 | 9,830 | 6,162 | 1014 |
 | AsciiDoc | 13,717 | 43 | 6,273 | 427 |
 
 ## OpenSSF Scorecard
 
-Overall score: **7.6 / 10**
+Overall score: **7.8 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
 ## Source
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.2.26` (2026-11-24)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 6,435 · **Forks**: 1,244 · **Open issues**: 4,326 · **Contributors**: 484
+- **Stars**: 6,435 · **Forks**: 1,245 · **Open issues**: 4,331 · **Contributors**: 484
 
 ## Totals (cumulative)
 
-- **Releases**: 448 · **Merged PRs**: 7562 · **Open PRs**: 256 · **Closed issues**: 3859 · **Open issues**: 467 · **Commits**: 18108
+- **Releases**: 448 · **Merged PRs**: 7576 · **Open PRs**: 243 · **Closed issues**: 3860 · **Open issues**: 471 · **Commits**: 18118
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 9 | 264 | 70 | 9 | 11 | 308 |
-| last60d | 2026-10-01 | 31 | 692 | 99 | 39 | 48 | 1014 |
-| 90d | 2026-09-01 | 50 | 1202 | 126 | 75 | 67 | 1656 |
-| last180d | 2026-06-03 | 76 | 1373 | 134 | 108 | 71 | 2115 |
-| 360d | 2025-12-05 | 100 | 1630 | 189 | 162 | 87 | 3196 |
-| last720d | 2024-12-10 | 100 | 2074 | 208 | 312 | 146 | 3807 |
+| 30d | 2026-11-01 | 9 | 277 | 66 | 9 | 16 | 320 |
+| last60d | 2026-10-02 | 28 | 691 | 95 | 38 | 52 | 1026 |
+| 90d | 2026-09-02 | 50 | 1195 | 123 | 75 | 72 | 1668 |
+| last180d | 2026-06-04 | 75 | 1384 | 129 | 109 | 75 | 2127 |
+| 360d | 2025-12-06 | 100 | 1642 | 184 | 163 | 91 | 3208 |
+| last720d | 2024-12-11 | 100 | 2086 | 203 | 311 | 149 | 3816 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for micronaut-core lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:56:25Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:51:19Z._
