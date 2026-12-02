@@ -2,120 +2,120 @@ about:
   description: "Micronaut Application Framework"
   license: Apache-2.0
   homepage: http://micronaut.io
-  head: 8fb8bfa
+  head: 1f5acb6
   archived: false
-  latestVersion: "v5.2.26"
-  latestRelease: "v5.2.26"
+  latestVersion: "v5.2.27"
+  latestRelease: "v5.2.27"
   latestPrerelease: "v5.0.0-RC2"
-  collectedAt: 2026-12-01T15:50:49Z
+  collectedAt: 2026-12-02T21:22:31Z
 timeline:
   created: 2018-03-07
-  lastCommit: 2026-12-01
-  lastVersion: 2026-11-24
-  lastRelease: 2026-11-24
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-02
+  lastRelease: 2026-12-02
   lastPrerelease: 2026-05-06
 popularity:
   star: 6435
   watcher: 165
-  fork: 1245
-  release: 448
-  contributor: 484
-  pullRequest: 9212
+  fork: 1246
+  release: 449
+  contributor: 485
+  pullRequest: 9215
   issue: 4331
 language:
-  Java: 38317419
-  Groovy: 16568440
-  Python: 1782567
+  Java: 38515012
+  Groovy: 16724661
+  Python: 1844624
   Kotlin: 1516174
   HTML: 30980
   JavaScript: 2551
   Shell: 834
   CSS: 108
-totalBytes: 58219073
+totalBytes: 58634944
 recent:
   last30d:
-    since: 2026-11-01
-    release: 9
-    mergedPR: 277
-    openPR: 66
-    closedIssue: 9
-    openIssue: 16
-    commit: 320
+    since: 2026-11-02
+    release: 10
+    mergedPR: 279
+    openPR: 55
+    closedIssue: 10
+    openIssue: 11
+    commit: 340
   last60d:
-    since: 2026-10-02
-    release: 28
-    mergedPR: 691
-    openPR: 95
-    closedIssue: 38
-    openIssue: 52
-    commit: 1026
+    since: 2026-10-03
+    release: 27
+    mergedPR: 697
+    openPR: 85
+    closedIssue: 42
+    openIssue: 47
+    commit: 1046
   last90d:
-    since: 2026-09-02
-    release: 50
-    mergedPR: 1195
-    openPR: 123
-    closedIssue: 75
-    openIssue: 72
-    commit: 1668
+    since: 2026-09-03
+    release: 51
+    mergedPR: 1200
+    openPR: 111
+    closedIssue: 79
+    openIssue: 67
+    commit: 1688
   last180d:
-    since: 2026-06-04
-    release: 75
-    mergedPR: 1384
-    openPR: 129
-    closedIssue: 109
-    openIssue: 75
-    commit: 2127
+    since: 2026-06-05
+    release: 74
+    mergedPR: 1396
+    openPR: 118
+    closedIssue: 113
+    openIssue: 70
+    commit: 2147
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 100
-    mergedPR: 1642
-    openPR: 184
-    closedIssue: 163
-    openIssue: 91
-    commit: 3208
+    mergedPR: 1655
+    openPR: 174
+    closedIssue: 166
+    openIssue: 86
+    commit: 3228
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 100
-    mergedPR: 2086
-    openPR: 203
-    closedIssue: 311
-    openIssue: 149
-    commit: 3816
+    mergedPR: 2098
+    openPR: 193
+    closedIssue: 314
+    openIssue: 143
+    commit: 3834
 total:
-  release: 448
-  mergedPR: 7576
-  openPR: 243
-  closedIssue: 3860
-  openIssue: 471
-  commit: 18118
+  release: 449
+  mergedPR: 7589
+  openPR: 229
+  closedIssue: 3865
+  openIssue: 466
+  commit: 18137
 ---
 path: /home/runner/.x-repo/github.com/micronaut-projects/micronaut-core
-collectedAt: 2026-12-01T15:51:13Z
+collectedAt: 2026-12-02T21:22:51Z
 loc:
   Java:
-    code: 599533
-    comments: 267040
-    blanks: 93504
-    files: 7871
+    code: 601862
+    comments: 268324
+    blanks: 93735
+    files: 7882
   Groovy:
-    code: 374144
-    comments: 33312
-    blanks: 82348
-    files: 3415
+    code: 377470
+    comments: 33431
+    blanks: 83112
+    files: 3420
   Python:
-    code: 34197
-    comments: 2628
-    blanks: 6353
-    files: 617
+    code: 35304
+    comments: 2706
+    blanks: 6563
+    files: 621
   Kotlin:
     code: 31470
     comments: 9830
     blanks: 6162
     files: 1014
   AsciiDoc:
-    code: 13717
+    code: 13793
     comments: 43
-    blanks: 6273
+    blanks: 6305
     files: 427
   Json:
     code: 2030
@@ -174,8 +174,8 @@ loc:
     files: 2
   Markdown:
     code: 0
-    comments: 1325
-    blanks: 571
+    comments: 1516
+    blanks: 611
     files: 29
   Text:
     code: 0
@@ -183,10 +183,10 @@ loc:
     blanks: 1
     files: 27
 total:
-  code: 1058363
-  comments: 315054
-  blanks: 195528
-  files: 13525
+  code: 1065205
+  comments: 316726
+  blanks: 196805
+  files: 13545
 ---
 date: "2026-11-30"
 repo:
@@ -319,4 +319,4 @@ checks:
     details:
       - 'Warn: 18 commits out of 29 are checked with a SAST tool'
 ---
-{"id":456514683,"author":{"login":"sdelamo","id":864788,"node_id":"MDQ6VXNlcjg2NDc4OA==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOB2eaPM4bNdx7","tag_name":"v5.2.26","target_commitish":"5.2.x","name":"Micronaut Core 5.2.26","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-24T09:06:56Z","updated_at":"2026-11-24T09:06:58Z","published_at":"2026-11-24T09:03:32Z","assets":[],"body":"<!-- Release notes generated using configuration in .github/release.yml at 5.2.x -->\r\n\r\n## What's Changed\r\n### Other Changes 💡\r\n* Evaluate expressions in the annotation metadata of intercepted methods that also have placeholders by @sdelamo in https://github.com/micronaut-projects/micronaut-core/pull/14545\r\n\r\n**Full Changelog**: https://github.com/micronaut-projects/micronaut-core/compare/v5.2.25...v5.2.26","mentions_count":1}
+{"id":466689434,"author":{"login":"graemerocher","id":66626,"node_id":"MDQ6VXNlcjY2NjI2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOB2eaPM4b0R2a","tag_name":"v5.2.27","target_commitish":"5.2.x","name":"v5.2.27","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-02T18:29:22Z","updated_at":"2026-12-02T18:29:25Z","published_at":"2026-12-02T18:04:07Z","assets":[],"body":"<!-- Release notes generated using configuration in .github/release.yml at 5.2.x -->\r\n\r\n## What's Changed\r\n### Bug Fixes 🐞\r\n* Send \"/\" as the request path when a client request URI has an empty path by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14603\r\n* Python: keep the VFS file list in step with incremental outputs after a class rename by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14626\r\n* Fix compiling a @ContextPooled Python class that extends a Python class with an injected __init__ by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14607\r\n* Run a handwritten __init__ when constructing an introspected Python class from Java by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14631\r\n### Improvements ⭐\r\n* Read Enum members and None of a pooled entity in the caller's context by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14605\r\n* Hand Python the Python objects of entities in Java collections, Optionals and AOP bean results by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14608\r\n* Accept empty and docstring-only package __init__.py files in Pyronaut sources by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14599\r\n\r\n\r\n**Full Changelog**: https://github.com/micronaut-projects/micronaut-core/compare/v5.2.26...v5.2.27","mentions_count":1}
