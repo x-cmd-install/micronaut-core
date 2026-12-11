@@ -14,15 +14,15 @@ x install micronaut-core
 
 ## 代码洞察
 
-合计: **1,071,152** 行代码（覆盖前 5 种语言、共 **13401** 个文件）。
+合计: **1,096,169** 行代码（覆盖前 5 种语言、共 **13478** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Java | 606,599 | 269,726 | 94,368 | 7909 |
-| Groovy | 379,184 | 33,520 | 83,451 | 3428 |
-| Python | 35,327 | 2,711 | 6,570 | 621 |
-| Kotlin | 31,476 | 9,833 | 6,163 | 1014 |
-| AsciiDoc | 13,956 | 44 | 6,381 | 429 |
+| Java | 620,158 | 273,776 | 95,764 | 7975 |
+| Groovy | 383,157 | 33,860 | 84,270 | 3436 |
+| Python | 42,699 | 3,258 | 7,200 | 623 |
+| Kotlin | 31,524 | 9,839 | 6,165 | 1014 |
+| AsciiDoc | 14,016 | 44 | 6,412 | 430 |
 
 ## OpenSSF Scorecard 评分
 
@@ -42,35 +42,35 @@ x install micronaut-core
 
 ## 发布
 
-- **最新版本**: `v4.10.38` (2026-12-09)
-- **最近提交**: 2026-12-10
+- **最新版本**: `v5.3.1` (2026-12-11)
+- **最近提交**: 2026-12-11
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 6,435 · **Fork**: 1,252 · **开放 issue**: 4,337 · **贡献者**: 486
+- **Star**: 6,436 · **Fork**: 1,253 · **开放 issue**: 4,349 · **贡献者**: 491
 
 ## 累计统计
 
-- **发布数**: 454 · **已合并 PR**: 7618 · **开放 PR**: 248 · **已关闭 issue**: 3869 · **开放 issue**: 468 · **提交数**: 18167
+- **发布数**: 456 · **已合并 PR**: 7649 · **开放 PR**: 226 · **已关闭 issue**: 3876 · **开放 issue**: 473 · **提交数**: 18205
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 12 | 165 | 74 | 12 | 10 | 203 |
-| last60d | 2026-10-11 | 28 | 557 | 100 | 35 | 35 | 943 |
-| 90d | 2026-09-11 | 52 | 1104 | 130 | 70 | 65 | 1520 |
-| last180d | 2026-06-13 | 77 | 1415 | 139 | 117 | 72 | 2151 |
-| 360d | 2025-12-15 | 100 | 1678 | 192 | 167 | 87 | 3234 |
-| last720d | 2024-12-20 | 100 | 2112 | 212 | 315 | 145 | 3844 |
+| 30d | 2026-11-11 | 14 | 189 | 51 | 15 | 19 | 250 |
+| last60d | 2026-10-12 | 30 | 573 | 78 | 38 | 43 | 990 |
+| 90d | 2026-09-12 | 50 | 1122 | 108 | 74 | 73 | 1567 |
+| last180d | 2026-06-14 | 79 | 1446 | 117 | 121 | 80 | 2198 |
+| 360d | 2025-12-16 | 100 | 1704 | 170 | 171 | 94 | 3281 |
+| last720d | 2024-12-21 | 100 | 2142 | 190 | 320 | 152 | 3881 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [artifacts.zip](https://github.com/micronaut-projects/micronaut-core/releases/download/v5.3.0/artifacts.zip) | 224.2 MiB | `other` |
-| [multiple.intoto.jsonl](https://github.com/micronaut-projects/micronaut-core/releases/download/v5.3.0/multiple.intoto.jsonl) | 597.7 KiB | `other` |
+| [artifacts.zip](https://github.com/micronaut-projects/micronaut-core/releases/download/v5.3.1/artifacts.zip) | 224.8 MiB | `other` |
+| [multiple.intoto.jsonl](https://github.com/micronaut-projects/micronaut-core/releases/download/v5.3.1/multiple.intoto.jsonl) | 461.2 KiB | `other` |
 
 ## 改进这些数据
 
@@ -81,4 +81,4 @@ micronaut-core 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/in
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T14:16:00Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T14:52:02Z._
