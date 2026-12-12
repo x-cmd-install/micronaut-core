@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 235712885,
       "digest": "sha256:730fc47f5ebcecf9cd20e282f886d320759619d1adc1fb308893cac4a4cd53c9",
-      "download_count": 0,
+      "download_count": 2,
       "created_at": "2026-12-11T12:52:25Z",
       "updated_at": "2026-12-11T12:52:38Z",
       "browser_download_url": "https://github.com/micronaut-projects/micronaut-core/releases/download/v5.3.1/artifacts.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 472283,
       "digest": "sha256:0a52d7609be468047f59c26487565d80de202c24a314ea1e122bc5f60ec267fd",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-11T12:23:02Z",
       "updated_at": "2026-12-11T12:23:03Z",
       "browser_download_url": "https://github.com/micronaut-projects/micronaut-core/releases/download/v5.3.1/multiple.intoto.jsonl"
