@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 456 · **Merged PRs**: 7655 · **Open PRs**: 236 · **Closed issues**: 3879 · **Open issues**: 470 · **Commits**: 18211
+- **Releases**: 456 · **Merged PRs**: 7655 · **Open PRs**: 240 · **Closed issues**: 3879 · **Open issues**: 470 · **Commits**: 18211
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 11 | 163 | 58 | 15 | 16 | 206 |
-| last60d | 2026-10-14 | 30 | 541 | 87 | 39 | 39 | 838 |
-| 90d | 2026-09-14 | 50 | 1113 | 116 | 77 | 70 | 1463 |
-| last180d | 2026-06-16 | 79 | 1450 | 127 | 123 | 77 | 2175 |
-| 360d | 2025-12-18 | 100 | 1707 | 179 | 174 | 91 | 3256 |
-| last720d | 2024-12-23 | 100 | 2144 | 200 | 323 | 149 | 3886 |
+| 30d | 2026-11-14 | 11 | 154 | 62 | 15 | 16 | 206 |
+| last60d | 2026-10-15 | 30 | 529 | 90 | 38 | 38 | 838 |
+| 90d | 2026-09-15 | 49 | 1105 | 120 | 76 | 69 | 1463 |
+| last180d | 2026-06-17 | 78 | 1446 | 131 | 122 | 77 | 2175 |
+| 360d | 2025-12-19 | 100 | 1706 | 183 | 174 | 91 | 3256 |
+| last720d | 2024-12-24 | 100 | 2143 | 204 | 321 | 149 | 3873 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for micronaut-core lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:08:30Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:51:09Z._
