@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/micronaut-projects/micronaut-core/releases/477995137",
-  "assets_url": "https://api.github.com/repos/micronaut-projects/micronaut-core/releases/477995137/assets",
-  "upload_url": "https://uploads.github.com/repos/micronaut-projects/micronaut-core/releases/477995137/assets{?name,label}",
-  "html_url": "https://github.com/micronaut-projects/micronaut-core/releases/tag/v5.3.1",
-  "id": 477995137,
+  "url": "https://api.github.com/repos/micronaut-projects/micronaut-core/releases/482470016",
+  "assets_url": "https://api.github.com/repos/micronaut-projects/micronaut-core/releases/482470016/assets",
+  "upload_url": "https://uploads.github.com/repos/micronaut-projects/micronaut-core/releases/482470016/assets{?name,label}",
+  "html_url": "https://github.com/micronaut-projects/micronaut-core/releases/tag/v5.3.2",
+  "id": 482470016,
   "author": {
     "login": "graemerocher",
     "id": 66626,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOB2eaPM4cfaCB",
-  "tag_name": "v5.3.1",
+  "node_id": "RE_kwDOB2eaPM4cweiA",
+  "tag_name": "v5.3.2",
   "target_commitish": "5.3.x",
-  "name": "v5.3.1",
+  "name": "v5.3.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-11T10:14:25Z",
-  "updated_at": "2026-12-11T12:52:38Z",
-  "published_at": "2026-12-11T10:11:50Z",
+  "created_at": "2026-12-15T00:03:03Z",
+  "updated_at": "2026-12-15T03:07:55Z",
+  "published_at": "2026-12-14T23:59:28Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/micronaut-projects/micronaut-core/releases/assets/865388353",
-      "id": 865388353,
-      "node_id": "RA_kwDOB2eaPM4zlMdB",
+      "url": "https://api.github.com/repos/micronaut-projects/micronaut-core/releases/assets/882961288",
+      "id": 882961288,
+      "node_id": "RA_kwDOB2eaPM40oOuI",
       "name": "artifacts.zip",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 235712885,
-      "digest": "sha256:730fc47f5ebcecf9cd20e282f886d320759619d1adc1fb308893cac4a4cd53c9",
+      "size": 235874119,
+      "digest": "sha256:59f4e5e7026ed7d4a9fa048aa7a8c4041f9a86988d5ae9d0194c198c0d7eaf08",
       "download_count": 2,
-      "created_at": "2026-12-11T12:52:25Z",
-      "updated_at": "2026-12-11T12:52:38Z",
-      "browser_download_url": "https://github.com/micronaut-projects/micronaut-core/releases/download/v5.3.1/artifacts.zip"
+      "created_at": "2026-12-15T02:55:38Z",
+      "updated_at": "2026-12-15T02:55:46Z",
+      "browser_download_url": "https://github.com/micronaut-projects/micronaut-core/releases/download/v5.3.2/artifacts.zip"
     },
     {
-      "url": "https://api.github.com/repos/micronaut-projects/micronaut-core/releases/assets/865288645",
-      "id": 865288645,
-      "node_id": "RA_kwDOB2eaPM4zk0HF",
+      "url": "https://api.github.com/repos/micronaut-projects/micronaut-core/releases/assets/883004911",
+      "id": 883004911,
+      "node_id": "RA_kwDOB2eaPM40oZXv",
       "name": "multiple.intoto.jsonl",
       "label": "",
       "uploader": {
@@ -101,16 +101,16 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 472283,
-      "digest": "sha256:0a52d7609be468047f59c26487565d80de202c24a314ea1e122bc5f60ec267fd",
+      "size": 464405,
+      "digest": "sha256:85bd78052554bc3a70e927955120daeb3af5ed145188ac00400d9b2289607453",
       "download_count": 1,
-      "created_at": "2026-12-11T12:23:02Z",
-      "updated_at": "2026-12-11T12:23:03Z",
-      "browser_download_url": "https://github.com/micronaut-projects/micronaut-core/releases/download/v5.3.1/multiple.intoto.jsonl"
+      "created_at": "2026-12-15T03:07:55Z",
+      "updated_at": "2026-12-15T03:07:55Z",
+      "browser_download_url": "https://github.com/micronaut-projects/micronaut-core/releases/download/v5.3.2/multiple.intoto.jsonl"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/micronaut-projects/micronaut-core/tarball/v5.3.1",
-  "zipball_url": "https://api.github.com/repos/micronaut-projects/micronaut-core/zipball/v5.3.1",
-  "body": "<!-- Release notes generated using configuration in .github/release.yml at 5.3.x -->\r\n\r\n## What's Changed\r\n### New Features 🎉\r\n* Allow filtering discovered property source loaders. by @ZARAYACH in https://github.com/micronaut-projects/micronaut-core/pull/14661\r\n* Enable TCP_NODELAY by default in HTTP client, avoid closing external resolver groups, and add IoUring domain socket support by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14692\r\n### Bug Fixes 🐞\r\n* Fail the HTTP/2 request body when it cannot be decompressed by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14538\r\n* Fix HTTP/1 cleanup when event loop rejects response write by @NimeshXTV in https://github.com/micronaut-projects/micronaut-core/pull/14667\r\n* Initialize BeanInitializationFailure at build time for native images by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14670\r\n* Fix the class initialization deadlock of ConvertibleValues and ConvertibleValuesMap by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14693\r\n* Hand Python beans injected as a list or dict to Java as the interface they implement by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14669\r\n* Refuse GraalPy context settings that Micronaut overwrites by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14655\r\n* Answer 400 when an element of a streamed JSON body does not decode by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14660\r\n* Track a disabled bean once across repeated bean definition scans by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14703\r\n* Initialize Truffle's LibGraalObject ahead of the first generation only on HotSpot by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14700\r\n* Fix Python asyncio cancellation, shutdown and reactive context propagation by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14650\r\n* Fix Python type checker scoping/resolution bugs and static compiler edge cases by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14679\r\n* Fix Python compiler frontend, file manager, classloader, and AST element defects by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14677\r\n* Harden Python collection views, static helpers, callables, and exception resolution by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14676\r\n* Resolve configured static resources on the raw request path by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14662\r\n* Keep the per-type bean index safe for concurrent registration by @elgamal-ahmed in https://github.com/micronaut-projects/micronaut-core/pull/14704\r\n* Reuse the generated file when KSP visits the same path again by @adityad171 in https://github.com/micronaut-projects/micronaut-core/pull/14658\r\n* fix(http-client): share ByteBuf to text converter bridge by @helmipradita in https://github.com/micronaut-projects/micronaut-core/pull/14614\r\n* Fix races and cleanup gaps in Python context state by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14648\r\n* Erase a bounded type variable of a compiled class to its bound in Groovy by @adityad171 in https://github.com/micronaut-projects/micronaut-core/pull/14663\r\n* Pass advised Python methods the Python values of their caller by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14649\r\n* Fix Python incremental compilation gaps and build-call removal by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14653\r\n* Fix Python pooled calls that failed or deadlocked depending on pool settings and threads by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14647\r\n* Reload only the application modules when a reused Python context is reset by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14706\r\n* Copy Python response bodies while the call holds its context by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14651\r\n* Fix generated stubs of pooled and statically compiled Python code by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14654\r\n* Return a raw generic result at the declared parameterized type in static compilation by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14710\r\n* fix: instantiate @ContextPooled Python beans when the pool is disabled by @ZYZ666-RGB in https://github.com/micronaut-projects/micronaut-core/pull/14642\r\n* Leave to Python a raw result returned at a hint with type arguments, instead of casting it unchecked by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14711\r\n### Improvements ⭐\r\n* Encode Strings with String.getBytes instead of Netty charAt loops by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14681\r\n* Optimize AOP interceptor resolution, qualifiers, and ApplicationEventPublisher by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14659\r\n* Run Python coroutines on HTTP/2 connections and align the asyncio transport with CPython by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14652\r\n* [GR-82743] Use AtomicReferenceArray for ConcurrentLinkedHashMap read buffers by @mbasso in https://github.com/micronaut-projects/micronaut-core/pull/14697\r\n* Warn at startup that pooled contexts cannot all load C extensions without native module isolation by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14602\r\n* Head Python test failures by their message and link .py frames in the test report by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14701\r\n* Rewrite pytest assertions in the runtime bytecode of Python test modules by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14702\r\n### Docs 📖\r\n* Fix Micronaut Python guide inaccuracies, headings, and omissions by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14675\r\n* Correct comments that blame Java monitors for GraalPy GIL deadlocks by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14656\r\n* Replace ge.micronaut.io with develocity.micronaut.io by @sdelamo in https://github.com/micronaut-projects/micronaut-core/pull/14699\r\n### Dependency updates 🚀\r\n* Update to Netty 4.2.22.Final by @sdelamo in https://github.com/micronaut-projects/micronaut-core/pull/14694\r\n* Update netty-contrib-multipart to 1.0.1.Final by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14709\r\n### Other Changes 💡\r\n* Move the T2 owners from CODEOWNERS to the risk-tier rules by @alvarosanchez in https://github.com/micronaut-projects/micronaut-core/pull/14664\r\n* Fix configuration delegate test for methods with parameters by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14668\r\n* Fix the 5.3.x build after the 5.2.x merge-up: test schedulers of their own and one Qodana finding by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14671\r\n* build: Prefer Google's Maven Central mirror for Gradle resolution. by @ZARAYACH in https://github.com/micronaut-projects/micronaut-core/pull/14707\r\n* Test a late request body on a route that runs on another executor by @MikeFTV in https://github.com/micronaut-projects/micronaut-core/pull/14622\r\n* [micronaut-core] Update common files for branch 5.3.x by @cliponaut[bot] in https://github.com/micronaut-projects/micronaut-core/pull/14712\r\n\r\n## New Contributors\r\n* @ZARAYACH made their first contribution in https://github.com/micronaut-projects/micronaut-core/pull/14661\r\n* @NimeshXTV made their first contribution in https://github.com/micronaut-projects/micronaut-core/pull/14667\r\n* @mbasso made their first contribution in https://github.com/micronaut-projects/micronaut-core/pull/14697\r\n* @adityad171 made their first contribution in https://github.com/micronaut-projects/micronaut-core/pull/14658\r\n* @helmipradita made their first contribution in https://github.com/micronaut-projects/micronaut-core/pull/14614\r\n* @MikeFTV made their first contribution in https://github.com/micronaut-projects/micronaut-core/pull/14622\r\n* @ZYZ666-RGB made their first contribution in https://github.com/micronaut-projects/micronaut-core/pull/14642\r\n\r\n**Full Changelog**: https://github.com/micronaut-projects/micronaut-core/compare/v5.3.0...v5.3.1",
-  "mentions_count": 13
+  "tarball_url": "https://api.github.com/repos/micronaut-projects/micronaut-core/tarball/v5.3.2",
+  "zipball_url": "https://api.github.com/repos/micronaut-projects/micronaut-core/zipball/v5.3.2",
+  "body": "<!-- Release notes generated using configuration in .github/release.yml at 5.3.x -->\r\n\r\n## What's Changed\r\n### New Features 🎉\r\n* Follow Alt-Svc advertisements to HTTP/3 in the HTTP client by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14593\r\n### Bug Fixes 🐞\r\n* Python: qualify the reload order of a reset and guard the reload failure warnings by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14713\r\n* Keep pytest assertion rewriting defined across compilations of a reused parser by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14715\r\n* Refuse thread-starting executors and subprocesses on the fallback asyncio loop by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14728\r\n* Type map and collection properties of configuration builders as object and array in the JSON schema by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14730\r\n* Continue from breakpoint() in an embedded Python context by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14733\r\n* Python: leave module-level calls of non-annotation callables to the runtime by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14731\r\n* Python: answer a returned Java Optional with its value or 404, not an empty entity by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14739\r\n### Improvements ⭐\r\n* Test the hand-over of DTO projections and of entities read in async routes by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14737\r\n* Let Python open sockets in the application context by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14736\r\n* Name the Python call site of a Java exception thrown from Python code by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14734\r\n* Python: fail at startup when the io executor uses virtual threads by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14732\r\n* Name Python modules after their source files on disk when the source roots are configured by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14729\r\n* Python: import the application's bean classes into pre-started pooled contexts by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14735\r\n* Warn when a route or bean decorator is applied while the code runs by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14738\r\n### Other Changes 💡\r\n* [micronaut-core] Update common files for branch 5.3.x by @cliponaut[bot] in https://github.com/micronaut-projects/micronaut-core/pull/14741\r\n\r\n\r\n**Full Changelog**: https://github.com/micronaut-projects/micronaut-core/compare/v5.3.1...v5.3.2",
+  "mentions_count": 2
 }
