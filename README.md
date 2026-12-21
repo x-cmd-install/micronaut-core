@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.3.2` (2026-12-14)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-21
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 6,440 · **Forks**: 1,256 · **Open issues**: 4,351 · **Contributors**: 492
+- **Stars**: 6,440 · **Forks**: 1,257 · **Open issues**: 4,351 · **Contributors**: 492
 
 ## Totals (cumulative)
 
-- **Releases**: 457 · **Merged PRs**: 7682 · **Open PRs**: 234 · **Closed issues**: 3892 · **Open issues**: 459 · **Commits**: 18270
+- **Releases**: 457 · **Merged PRs**: 7683 · **Open PRs**: 237 · **Closed issues**: 3893 · **Open issues**: 458 · **Commits**: 18271
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 10 | 130 | 42 | 25 | 6 | 198 |
-| last60d | 2026-10-21 | 26 | 461 | 78 | 44 | 25 | 751 |
-| 90d | 2026-09-21 | 50 | 1058 | 112 | 87 | 54 | 1361 |
-| last180d | 2026-06-23 | 77 | 1462 | 126 | 132 | 66 | 2203 |
-| 360d | 2025-12-25 | 100 | 1727 | 178 | 187 | 79 | 3315 |
-| last720d | 2024-12-30 | 100 | 2168 | 199 | 333 | 138 | 3932 |
+| 30d | 2026-11-21 | 10 | 130 | 44 | 25 | 5 | 199 |
+| last60d | 2026-10-22 | 24 | 453 | 79 | 44 | 25 | 752 |
+| 90d | 2026-09-22 | 49 | 1018 | 110 | 85 | 52 | 1362 |
+| last180d | 2026-06-24 | 77 | 1461 | 129 | 132 | 65 | 2204 |
+| 360d | 2025-12-26 | 100 | 1727 | 181 | 188 | 78 | 3316 |
+| last720d | 2024-12-31 | 100 | 2169 | 202 | 334 | 137 | 3932 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for micronaut-core lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:43:39Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:14:33Z._
