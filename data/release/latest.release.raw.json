@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 235931478,
       "digest": "sha256:fe2640fdd8d272b0b3076d4952232d53dc85ce4cf5c4be9e471a19b533840d19",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-21T16:11:39Z",
       "updated_at": "2026-12-21T16:12:17Z",
       "browser_download_url": "https://github.com/micronaut-projects/micronaut-core/releases/download/v5.3.3/artifacts.zip"
