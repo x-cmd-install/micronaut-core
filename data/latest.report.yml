@@ -2,134 +2,134 @@ about:
   description: "Micronaut Application Framework"
   license: Apache-2.0
   homepage: http://micronaut.io
-  head: 5450d91
+  head: aaa20cb
   archived: false
-  latestVersion: "v5.3.3"
-  latestRelease: "v5.3.3"
+  latestVersion: "v5.3.4"
+  latestRelease: "v5.3.4"
   latestPrerelease: "v5.0.0-RC2"
-  collectedAt: 2027-01-01T06:29:46Z
+  collectedAt: 2027-01-02T05:51:01Z
 timeline:
   created: 2018-03-07
   lastCommit: 2027-01-01
-  lastVersion: 2026-12-21
-  lastRelease: 2026-12-21
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
   lastPrerelease: 2026-05-06
 popularity:
   star: 6442
   watcher: 162
-  fork: 1260
-  release: 458
+  fork: 1263
+  release: 459
   contributor: 495
-  pullRequest: 9485
+  pullRequest: 9505
   issue: 4359
 language:
-  Java: 40873637
-  Groovy: 17434487
-  Python: 2456932
-  Kotlin: 1552210
-  Scala: 834222
+  Java: 40926093
+  Groovy: 17483888
+  Python: 2458849
+  Kotlin: 1556893
+  Scala: 836608
   HTML: 32467
   JavaScript: 2551
   Shell: 834
   CSS: 130
-totalBytes: 63187470
+totalBytes: 63298313
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 10
-    mergedPR: 134
-    openPR: 126
+    mergedPR: 133
+    openPR: 134
     closedIssue: 17
     openIssue: 11
-    commit: 226
+    commit: 246
   last60d:
-    since: 2026-11-02
-    release: 19
-    mergedPR: 430
-    openPR: 154
+    since: 2026-11-03
+    release: 20
+    mergedPR: 435
+    openPR: 165
     closedIssue: 34
     openIssue: 15
-    commit: 627
+    commit: 647
   last90d:
-    since: 2026-10-03
-    release: 36
-    mergedPR: 848
-    openPR: 184
-    closedIssue: 74
-    openIssue: 43
-    commit: 1344
+    since: 2026-10-04
+    release: 37
+    mergedPR: 840
+    openPR: 194
+    closedIssue: 75
+    openIssue: 39
+    commit: 1364
   last180d:
-    since: 2026-07-05
-    release: 75
-    mergedPR: 1503
-    openPR: 213
-    closedIssue: 144
-    openIssue: 57
-    commit: 2296
+    since: 2026-07-06
+    release: 76
+    mergedPR: 1511
+    openPR: 223
+    closedIssue: 147
+    openIssue: 54
+    commit: 2316
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
-    mergedPR: 1784
-    openPR: 246
-    closedIssue: 201
-    openIssue: 69
-    commit: 3414
+    mergedPR: 1796
+    openPR: 252
+    closedIssue: 203
+    openIssue: 66
+    commit: 3434
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
-    mergedPR: 2218
-    openPR: 269
-    closedIssue: 353
-    openIssue: 122
-    commit: 3979
+    mergedPR: 2229
+    openPR: 275
+    closedIssue: 358
+    openIssue: 117
+    commit: 3991
 total:
-  release: 458
-  mergedPR: 7745
-  openPR: 303
-  closedIssue: 3964
-  openIssue: 395
-  commit: 18333
+  release: 459
+  mergedPR: 7757
+  openPR: 309
+  closedIssue: 3972
+  openIssue: 387
+  commit: 18345
 ---
 path: /home/runner/.x-repo/github.com/micronaut-projects/micronaut-core
-collectedAt: 2027-01-01T06:30:14Z
+collectedAt: 2027-01-02T05:51:27Z
 loc:
   Java:
-    code: 638762
-    comments: 278410
-    blanks: 98098
-    files: 8086
+    code: 639523
+    comments: 278587
+    blanks: 98166
+    files: 8089
   Groovy:
-    code: 392969
-    comments: 34581
-    blanks: 86160
-    files: 3473
+    code: 394252
+    comments: 34619
+    blanks: 86377
+    files: 3478
   Python:
-    code: 45306
-    comments: 3520
-    blanks: 7510
-    files: 629
+    code: 45351
+    comments: 3524
+    blanks: 7520
+    files: 630
   Kotlin:
-    code: 32213
-    comments: 10059
-    blanks: 6274
-    files: 1028
+    code: 32268
+    comments: 10088
+    blanks: 6288
+    files: 1030
   AsciiDoc:
-    code: 14654
+    code: 14791
     comments: 48
-    blanks: 6668
-    files: 433
+    blanks: 6722
+    files: 435
   Scala:
-    code: 11910
-    comments: 9304
-    blanks: 2787
-    files: 547
+    code: 11944
+    comments: 9323
+    blanks: 2797
+    files: 548
   Json:
     code: 2037
     comments: 0
     blanks: 0
     files: 10
   Yaml:
-    code: 1028
+    code: 1030
     comments: 245
     blanks: 15
     files: 26
@@ -189,10 +189,10 @@ loc:
     blanks: 1
     files: 31
 total:
-  code: 1141240
-  comments: 338435
-  blanks: 208442
-  files: 14387
+  code: 1143557
+  comments: 338702
+  blanks: 208815
+  files: 14401
 ---
 date: "2026-12-28"
 repo:
@@ -334,4 +334,4 @@ checks:
     details:
       - 'Warn: 29 commits out of 30 are checked with a SAST tool'
 ---
-{"id":491418297,"author":{"login":"sdelamo","id":864788,"node_id":"MDQ6VXNlcjg2NDc4OA==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOB2eaPM4dSnK5","tag_name":"v5.3.3","target_commitish":"5.3.x","name":"Micronaut Core 5.3.3","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-21T15:27:16Z","updated_at":"2026-12-21T17:04:33Z","published_at":"2026-12-21T15:23:58Z","assets":[{"id":916702239,"node_id":"RA_kwDOB2eaPM42o8Qf","name":"artifacts.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":235931478,"digest":"sha256:fe2640fdd8d272b0b3076d4952232d53dc85ce4cf5c4be9e471a19b533840d19","download_count":11,"created_at":"2026-12-21T16:11:39Z","updated_at":"2026-12-21T16:12:17Z"},{"id":916935794,"node_id":"RA_kwDOB2eaPM42p1Ry","name":"multiple.intoto.jsonl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":464472,"digest":"sha256:d5dc25d3db0e585cf76f841e87383569d859b118d67142cb3b4453b33d0581a2","download_count":1,"created_at":"2026-12-21T17:04:33Z","updated_at":"2026-12-21T17:04:33Z"}],"body":"<!-- Release notes generated using configuration in .github/release.yml at 5.3.x -->\r\n\r\n## What's Changed\r\n### New Features 🎉\r\n* Let introspections tell an omitted constructor argument from a provided null by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14766\r\n* Add StringUtils.sanitizeForLog for untrusted text in logs by @sdelamo in https://github.com/micronaut-projects/micronaut-core/pull/14779\r\n### Bug Fixes 🐞\r\n* Scan a run-time URLClassLoader's class path in a native image when the image has the same resource by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14767\r\n* Refuse an encoded slash in a single-segment route variable by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14769\r\n* Skip the binary compatibility check of the unreleased Python modules by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14530\r\n* Give the JSON schema of a map or collection set by a configuration builder its value type by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14770\r\n* Make the synthetic accessors of a Groovy property equal by property by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14760\r\n* Name the originating files of aggregating KSP outputs by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14772\r\n* Python: keep a pass-bodied class with a Java class and interface bases a class by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14789\r\n### Improvements ⭐\r\n* Hold the terminal state of a shared body buffer in one field by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14535\r\n* Give each WebSocket message payload one owner that releases it once by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14541\r\n* Hold HTTP/2 stream state in one field per concern, and never accept a stream reset by an error GOAWAY by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14543\r\n* Optimize core, coercion, bean definitions, startup, properties, and annotation processing by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14644\r\n### Dependency updates 🚀\r\n* Update dependency patch updates by @renovate[bot] in https://github.com/micronaut-projects/micronaut-core/pull/14746\r\n* Update dependency org.awaitility:awaitility to v4.4.0 by @renovate[bot] in https://github.com/micronaut-projects/micronaut-core/pull/14752\r\n* Update Gradle to v9.9.4 by @renovate[bot] in https://github.com/micronaut-projects/micronaut-core/pull/14747\r\n* Update plugin io.micronaut.build.shared.settings to v8.2.10 by @renovate[bot] in https://github.com/micronaut-projects/micronaut-core/pull/14786\r\n### Other Changes 💡\r\n* [micronaut-core] Update common files for branch 5.3.x by @cliponaut[bot] in https://github.com/micronaut-projects/micronaut-core/pull/14763\r\n\r\n\r\n**Full Changelog**: https://github.com/micronaut-projects/micronaut-core/compare/v5.3.2...v5.3.3","reactions":{"total_count":1,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0},"mentions_count":4}
+{"id":506635943,"author":{"login":"graemerocher","id":66626,"node_id":"MDQ6VXNlcjY2NjI2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOB2eaPM4eMqan","tag_name":"v5.3.4","target_commitish":"5.3.x","name":"v5.3.4","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-01T16:05:49Z","updated_at":"2027-01-01T16:27:18Z","published_at":"2027-01-01T15:58:17Z","assets":[{"id":984691580,"node_id":"RA_kwDOB2eaPM46sTN8","name":"artifacts.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":236473428,"digest":"sha256:7593bd7f559d0395f5260f2f27dbf0ad29d5ff22997cf748fb186601b64cdcb6","download_count":2,"created_at":"2027-01-01T16:27:00Z","updated_at":"2027-01-01T16:27:18Z"},{"id":984688833,"node_id":"RA_kwDOB2eaPM46sSjB","name":"multiple.intoto.jsonl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":474604,"digest":"sha256:2a7b8da0f1415f3d43c8ed125644124b5d2382af2bf4941ced458b828e7b2905","download_count":0,"created_at":"2027-01-01T16:26:19Z","updated_at":"2027-01-01T16:26:19Z"}],"body":"<!-- Release notes generated using configuration in .github/release.yml at 5.3.x -->\r\n\r\n## What's Changed\r\n### New Features 🎉\r\n* Add a fail-fast concurrency cap to service HTTP clients by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14547\r\n* Support concurrency limits for programmatically configured HTTP clients by @sdelamo in https://github.com/micronaut-projects/micronaut-core/pull/14773\r\n* Add strict read options to JsonMapper and Jackson Databind by @sdelamo in https://github.com/micronaut-projects/micronaut-core/pull/14771\r\n* Expose bound listener addresses on EmbeddedServer by @sdelamo in https://github.com/micronaut-projects/micronaut-core/pull/14775\r\n* Validate resolved destinations before HTTP client connections by @sdelamo in https://github.com/micronaut-projects/micronaut-core/pull/14777\r\n* Add HttpClientConfiguration.copy for programmatic client settings by @sdelamo in https://github.com/micronaut-projects/micronaut-core/pull/14776\r\n* Allow HTTP client registries to create isolated clients by @sdelamo in https://github.com/micronaut-projects/micronaut-core/pull/14774\r\n### Bug Fixes 🐞\r\n* Trust configured forwarding headers in the CORS localhost protection by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14798\r\n* Write the WebSocket upgrade response after earlier pipelined responses by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14800\r\n* Python: follow rebound names before warning of a dynamic decorator by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14765\r\n* Fix Python bridges of generic interface methods inherited through Python bases by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14791\r\n* Fail HTTP/3 connections when a proxy applies by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14804\r\n* Close the WebSocket client connection when the handshake fails by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14808\r\n* Do not reuse an HTTP/1 connection after CONNECT or 101 by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14805\r\n* Inherit unset SSL settings of an HTTP service from the default client by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14806\r\n* Don't assume one kind of thread for non-blocking routes in the HTTP server TCK by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14809\r\n* Keep matching collection arguments in createBean by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/12476\r\n* Tell files and directories apart in the resources of a native image by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14812\r\n* Honor @Fallback includes and excludes by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/12530\r\n* Release the body of a declarative client call that fails to bind by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14811\r\n* Harden MdcPropagationContext snapshots by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/12512\r\n* Fail an HTTPS response body that ends without a TLS close_notify by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14825\r\n* Keep the originating element of a bean registered from finish in the final round by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14803\r\n* Keep all query parameters when a URI is rebuilt by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14823\r\n* Apply ssl.key.alias in the JDK HTTP client by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14830\r\n* Use the service configuration for client ids that are not in kebab case by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14831\r\n* Answer 404 for a static resource name the file system does not allow by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14829\r\n* Refuse small bodies in the TCK test of the request body buffer limit by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14826\r\n* Serve files of a static resource directory created after startup by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14835\r\n* Keep the store of micronaut.ssl when a client or server block sets no path by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14855\r\n* Fix Python incremental compilation hang on anonymous Java classes by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14863\r\n* Keep no development generation through the failure of a published bean definition by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14875\r\n* Report undeclared annotation members in Groovy instead of crashing by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14923\r\n* Compare single-digit Java versions in @Requires(sdk = JAVA) by their numeric value by @AleksaMCode in https://github.com/micronaut-projects/micronaut-core/pull/14848\r\n* Keep body trailers across buffer() and add ServerHttpRequest#trailers() by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14778\r\n* Ignore record backing fields in implicit bean discovery by @MohanedElDeebGitHub in https://github.com/micronaut-projects/micronaut-core/pull/14443\r\n* Skip failing optional type converter registrars by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/12501\r\n* Fix bean-backed URI template expansion ordering by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/12537\r\n* KSP: use the INSTANCE field of Kotlin objects, and stop revisiting inherited nested classes by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14946\r\n* Answer relayed 101 responses on cleartext HTTP/2 listeners and HTTP/3 by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14856\r\n* fix(inject-kotlin): support executable kotlin accessors by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/12502\r\n* Retire HTTP/2 client connections that sent many stream resets by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14871\r\n### Improvements ⭐\r\n* Log a warning when static resources are served from the classpath root by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14816\r\n* Add a forward mode for HTTP proxies to the Netty HTTP client by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14790\r\n* Close idle pooled HTTP client connections after 60 seconds by default by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14807\r\n* Hold the resources of a Netty server run in one detached state by @dstepanov in https://github.com/micronaut-projects/micronaut-core/pull/14540\r\n### Docs 📖\r\n* Document that long-running work on a loom-carrier event loop stalls its IO by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14802\r\n* Document who may write to a static resource directory by @yawkat in https://github.com/micronaut-projects/micronaut-core/pull/14834\r\n* Restore Scala documentation and test suite by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/12981\r\n* Document passing the request context to coroutine builders by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14903\r\n* Document how to keep the request after Mono.fromFuture by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14877\r\n* Document that @Refreshable does not belong on configuration beans by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14951\r\n* Explain what micronaut.server.cors.enabled does by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14953\r\n### Dependency updates 🚀\r\n* Update dependency com.github.javaparser:javaparser-symbol-solver-core to v3.29.0 by @renovate[bot] in https://github.com/micronaut-projects/micronaut-core/pull/14787\r\n* Update dependency patch updates by @renovate[bot] in https://github.com/micronaut-projects/micronaut-core/pull/14785\r\n* chor(deps): updating io.micronaut.build.shared.settings to 8.3.0 & re… by @ZARAYACH in https://github.com/micronaut-projects/micronaut-core/pull/14797\r\n* Update io.projectreactor minor updates to v3.9.1 by @renovate[bot] in https://github.com/micronaut-projects/micronaut-core/pull/14796\r\n* Update dependency org.springframework.security:spring-security-crypto to v7.2.1 by @renovate[bot] in https://github.com/micronaut-projects/micronaut-core/pull/14795\r\n* Update dependency patch updates by @renovate[bot] in https://github.com/micronaut-projects/micronaut-core/pull/14850\r\n### Other Changes 💡\r\n* Respect environment deduction disabled flag in DefaultEnvironmentAndPackageDeducer by @mohit32886 in https://github.com/micronaut-projects/micronaut-core/pull/14492\r\n* Exclude the documentation examples from Sonar coverage by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14845\r\n* Test beans whose generics use a type generated in the same compilation by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14888\r\n* Test Kotlin factory beans that are proxied and restricted by @Bean(typed) by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14904\r\n* Test error handlers for requests with an Accept header by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14910\r\n* Test connection pool limits for proxied requests by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14921\r\n* Test that response filters get a response when a connection error is ignored by @graemerocher in https://github.com/micronaut-projects/micronaut-core/pull/14934\r\n\r\n## New Contributors\r\n* @mohit32886 made their first contribution in https://github.com/micronaut-projects/micronaut-core/pull/14492\r\n* @AleksaMCode made their first contribution in https://github.com/micronaut-projects/micronaut-core/pull/14848\r\n* @MohanedElDeebGitHub made their first contribution in https://github.com/micronaut-projects/micronaut-core/pull/14443\r\n\r\n**Full Changelog**: https://github.com/micronaut-projects/micronaut-core/compare/v5.3.3...v5.3.4","mentions_count":13}
